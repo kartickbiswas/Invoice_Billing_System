@@ -11,7 +11,9 @@
 
 Create professional invoices, manage customers and products, track payments, and print polished bills from one lightweight web application.
 
-[Features](#features) · [Quick Start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment) · [Contributing](#contributing)
+[![CI](https://github.com/kartickbiswas/Invoice_Billing_System/actions/workflows/ci.yml/badge.svg)](https://github.com/kartickbiswas/Invoice_Billing_System/actions/workflows/ci.yml)
+
+[Features](#features) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment) · [Contributing](#contributing)
 
 </div>
 
@@ -45,6 +47,19 @@ The application uses SQLite for local development and can be adapted to a hosted
 - **Testing:** Python `unittest`
 - **CI:** GitHub Actions
 - **Deployment:** Vercel-compatible configuration
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Browser] --> B[Flask routes]
+    B --> C[Jinja templates]
+    B --> D[SQLAlchemy models]
+    D --> E[(SQLite database)]
+    C --> F[Dashboard and print-ready invoices]
+```
+
+The application coordinates customer, product, company and invoice records through SQLAlchemy. Each invoice contains its associated line items and can be displayed in a dedicated print view.
 
 ## Project Structure
 
