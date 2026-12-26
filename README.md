@@ -83,8 +83,8 @@ invoice-billing-system/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kartickbiswas/invoice_billing_system.git
-cd invoice_billing_system
+git clone https://github.com/kartickbiswas/Invoice_Billing_System.git
+cd Invoice_Billing_System
 ```
 
 ### 2. Create a virtual environment
